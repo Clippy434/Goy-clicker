@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>süti clicker</title>
+    <style>
+        body{
+            text-align: center;
+            font-family:'Segoe UI',sans-serif;
+            background-color: #101229;
+            color: whitesmoke;
+            padding-top: 50px;
+        }
+        #gomb{
+            width: 150px;
+            cursor: pointer;
+            transition: transform 0.1s;
+        }
+        #gomb:active{
+            transform: scale(0.9);
+        }
+        .pontszam{
+            font-size: 30px; margin-top: 20px; color: rgba(0, 255, 255, 0.908);
+            font-weight: bolder;
+        }
+        
+    </style>
+</head>
+<body>
+    <h2>Kattints a Goyimra!</h2>
+    <img id="gomb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Star_of_David.svg/250px-Star_of_David.svg.png" alt="Süti" onclick="jatek()">
+    <div class="pontszam">Pontszám:<spam id="pontok">0</spam></div>
+    <div id="uzenet" class="szint">Kezdő Goy evő</div>
+
+    <script>
+        let pont = 0;
+        function jatek(){
+            pont=pont+1
+            document.getElementById("pontok").innerText=pont;
+            if (pont==10){
+                document.getElementById("uzenet").innerText="Ügyes Goy"
+            }
+            if (pont==15){
+                document.getElementById("uzenet").innerText="Nagyon Ügyes Goy"
+            }
+            if (pont==30){
+                document.getElementById("uzenet").innerText="Profi Goy"
+            }
+            if (pont==67){
+                document.getElementById("uzenet").innerText="Ügyes Profi Goy"
+            }
+            if (pont==100){
+                document.getElementById("uzenet").innerText="Mossad Tier Goy"
+            }
+            if (pont==110){
+                document.getElementById("uzenet").innerText="Ügyes Mossad Tier Goy"
+            }
+            if (pont==135){
+                document.getElementById("uzenet").innerText="Mossad Goy Tier 3"
+            }
+            if (pont==150){
+                document.getElementById("uzenet").innerText="Silver 2 Goy"
+            }
+            if (pont==180){
+                document.getElementById("uzenet").innerText="Golden Goyim"
+            }
+            if (pont==200){
+                document.getElementById("uzenet").innerText="Epstein Type shit"
+            }
+            if (pont==250){
+                document.getElementById("uzenet").innerText="Donald Trump Type shit"
+            }
+            if (pont==300){
+                document.getElementById("uzenet").innerText="Goyim tier 3"
+            }
+            if (pont==450){
+                document.getElementById("uzenet").innerText="Goyim GOD"
+            }
+            if (pont==500){
+                document.getElementById("uzenet").innerText="Benjamin Netanyahu"
+            }
+
+        }
+    </script>
+</body>
+</html>
